@@ -63,9 +63,6 @@ export async function parseController(
             files?.jobFile?.[0]
         );
         
-        console.log("========== ACTUAL JOB TEXT ==========");
-        console.log(jobDocument.text);
-        console.log("======================================");
         const job = await parseJob(
             jobDocument.text
         );

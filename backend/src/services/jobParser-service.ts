@@ -11,9 +11,6 @@ export async function parseJob(
 ): Promise<JobParserResponse> {
 
     const prompt = buildJobParserPrompt(document);
-    console.log("========== JOB PARSER INPUT ==========");
-    console.log(prompt);
-    console.log("======================================");
     const completion = await groq.chat.completions.create({
         model: "qwen/qwen3.8-27b",
         temperature: 0,
